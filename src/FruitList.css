@@ -1,0 +1,34 @@
+.fruit-container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fef9f9;
+  border: 2px solid #f1c40f;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.fruit-container h2 {
+  color: #d35400;
+}
+
+.fruit-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.fruit-container li {
+  background-color: #f9e79f;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  color: #2c3e50;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+.fruit-container li:hover {
+  transform: scale(1.05);
+  background-color: #f7dc6f;
+}
