@@ -110,4 +110,4 @@ For more details, see the [Create React App documentation](https://facebook.gith
 
 ## License
 
-## This project is open-source and free to use.
+This project is open-source and free to use.
